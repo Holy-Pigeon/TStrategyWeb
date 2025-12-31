@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Runtime files
+.web.pid
+.web_port
+web.pid
+
+# Local env
+.env.local
+.env.*.local
+
+# CodeBuddy
+.codebuddy/
